@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/Eitri-Swift.h</key>
 		<data>
-		8Bttp+CTxtqeIo+NFOtirsEC5hA=
+		aeF4W0eNZuy8lBNYHbcfIXanvl8=
 		</data>
 		<key>Headers/Eitri.h</key>
 		<data>
@@ -14,27 +14,27 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		KKSLK4WREh3ZBY4g2DYF4oU3cPw=
+		uf3mXcLNkxmvOqLJIa05d1elbw8=
 		</data>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		K3GU8Aw+gxbVZ3aXGtiCfkcYjP8=
+		6EPf/McWE3z9fSL5PiiEPeKAe1Q=
 		</data>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		aJFjFh00ckT9eJNRJyIWudnid8c=
+		EBtLq4EnhL1bpUYjygSSiB9sZXM=
 		</data>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		Ifyh8nquoXYbZF1KnLe6H4iGYp0=
+		Yz+gy1Iy8PkeFSVm//khT5gQXWU=
 		</data>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		aJFjFh00ckT9eJNRJyIWudnid8c=
+		EBtLq4EnhL1bpUYjygSSiB9sZXM=
 		</data>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		edIqRoHnqMQ24BDQe4cFFzJsOHI=
+		0CGb3BpCueueP+SCsmLd/GaEnCc=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -47,7 +47,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			NYd4IoQERoquG7y1GecolKz3eBbLgKq6RYG4n0MeiZ8=
+			RbOXqLNaBoQTLyESw7XmZuztCtUTzEA3NGf5b4L8P+M=
 			</data>
 		</dict>
 		<key>Headers/Eitri.h</key>
@@ -61,35 +61,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			I6zEUFWkYRcPMSrpzVZdjEG0kPW2A8CYTKRR3p8VptQ=
+			6yCqltXgr1Ojv3iUKP4QJWtRudc5T4Buk2ki4dfFLOU=
 			</data>
 		</dict>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Tv8zdpAoJ8V6ln+cYNZ0JNrjqXKmFLlpxacVfIxD9pw=
+			MJ+JoiwTOgCuqnOjmsVKHEfmEUn/vMXHAurwm79Fthc=
 			</data>
 		</dict>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tVPBXI6BlNaw8Q360bcJCtl6hnf03lxJbnLWn5HVd88=
+			F2hZmYd91uXynHZVpAfM77Rgm4V29B3uEjwJNALJ+hk=
 			</data>
 		</dict>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Tv8zdpAoJ8V6ln+cYNZ0JNrjqXKmFLlpxacVfIxD9pw=
+			MJ+JoiwTOgCuqnOjmsVKHEfmEUn/vMXHAurwm79Fthc=
 			</data>
 		</dict>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JS86TBvtqHJPtlgbZsV3izOLlf39pkknO3sdGbR60Ds=
+			ykobUDN8ZV1Mm33zRAlhjB2LwoxhotBNBK8e3tHkT8U=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

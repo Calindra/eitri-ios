@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/Eitri-Swift.h</key>
 		<data>
-		rA1Mf6Fp/6acYh/bNmraP0cFAJw=
+		EvJ8GhJS1g4hVaaAUR4PBUhvV8w=
 		</data>
 		<key>Headers/Eitri.h</key>
 		<data>
@@ -14,47 +14,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		dCLGM3vTgzo2z3eI8S8W/T4Ebt8=
+		QwI3o0lhO2HUghSVPH53IbE6zdM=
 		</data>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		K3GU8Aw+gxbVZ3aXGtiCfkcYjP8=
+		6EPf/McWE3z9fSL5PiiEPeKAe1Q=
 		</data>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ubw/rZw2KkuzSkabtsmmeBrGXdA=
+		ePsJaIlXKOxK7WL6luZqGsZvWUg=
 		</data>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		YkdFTO+PIHJF9yUxIlFVEJMZWgE=
+		cskG223+Kv2anCbb+e8wNC9Kz8E=
 		</data>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ubw/rZw2KkuzSkabtsmmeBrGXdA=
+		ePsJaIlXKOxK7WL6luZqGsZvWUg=
 		</data>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Il5wY+XCv9sb+KzMDJ5Ze14AGr0=
+		HlOZalV1TBTrCX9zsmfKrRFc6uA=
 		</data>
 		<key>Modules/Eitri.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		K3GU8Aw+gxbVZ3aXGtiCfkcYjP8=
+		6EPf/McWE3z9fSL5PiiEPeKAe1Q=
 		</data>
 		<key>Modules/Eitri.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		6bGA43mD95iPBwEGJ37I12C22qI=
+		QqfGS4/VlK+NJ/u8QDt5TFfV2iI=
 		</data>
 		<key>Modules/Eitri.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		U4z4m/bgFMF6/eUeoSDUXdfIhII=
+		OklSktkcOdRZ7B4Ibn5dALQGBVc=
 		</data>
 		<key>Modules/Eitri.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		6bGA43mD95iPBwEGJ37I12C22qI=
+		QqfGS4/VlK+NJ/u8QDt5TFfV2iI=
 		</data>
 		<key>Modules/Eitri.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		RQX7mx6KJYGhM6n7U0xQrBfP69M=
+		C80dnkm7mP39i1R/pX3+KXLB0WQ=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -67,7 +67,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Oe0HvmMavKH+Ty/9qn4n8LCRvvySxhW+gmtQkfpRQ5g=
+			xY6P+Mr8ooqqA8zk7zmS6emAZZKE4DfT8XlqZu/GsUI=
 			</data>
 		</dict>
 		<key>Headers/Eitri.h</key>
@@ -81,70 +81,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			I6zEUFWkYRcPMSrpzVZdjEG0kPW2A8CYTKRR3p8VptQ=
+			6yCqltXgr1Ojv3iUKP4QJWtRudc5T4Buk2ki4dfFLOU=
 			</data>
 		</dict>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UhHXKvmExNG39gqJ+rN9Us2zOM42WW2UL2FbUvLhCOw=
+			qiI5wpQ0/mDz8DfPsbU9aGhAmR+U07dHMaS+T9ljjtg=
 			</data>
 		</dict>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lubgAFGPGVzGw0WHiUjAAwMnptLlE0Sa3ZDwrJjCMEk=
+			QFpaE/lCIj1AguxFdX5iTsVGynyNC3Fnt0f8Jbn9ikc=
 			</data>
 		</dict>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UhHXKvmExNG39gqJ+rN9Us2zOM42WW2UL2FbUvLhCOw=
+			qiI5wpQ0/mDz8DfPsbU9aGhAmR+U07dHMaS+T9ljjtg=
 			</data>
 		</dict>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			MCtg1KgN6Rim+NbaYZU/wo8ksrarcmYXSGOwSJzL00c=
+			uqZYA9XQBrsTEQhgQiKH9S+KUXezEEygwtEzdy8JGWU=
 			</data>
 		</dict>
 		<key>Modules/Eitri.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			I6zEUFWkYRcPMSrpzVZdjEG0kPW2A8CYTKRR3p8VptQ=
+			6yCqltXgr1Ojv3iUKP4QJWtRudc5T4Buk2ki4dfFLOU=
 			</data>
 		</dict>
 		<key>Modules/Eitri.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TigOwILkelWy4pDYgdrx3qDpD+4SMs9m3/TzqLcNAsw=
+			dMGn9zOywZ1tog7zC+si/RoE6RvNDcfhpjwnHq7soSc=
 			</data>
 		</dict>
 		<key>Modules/Eitri.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			08sKj9G3AXiTeUQg67feEOvaRba9+DGWsk+2t6w5a7g=
+			W4Dl+hS/NTAVnU4/L4jwg0QjN9iWHk2QVYyUlFXqEw8=
 			</data>
 		</dict>
 		<key>Modules/Eitri.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TigOwILkelWy4pDYgdrx3qDpD+4SMs9m3/TzqLcNAsw=
+			dMGn9zOywZ1tog7zC+si/RoE6RvNDcfhpjwnHq7soSc=
 			</data>
 		</dict>
 		<key>Modules/Eitri.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pplzk9XlWv73uqrfJVT5hGAAiijMsueORHQUsbe9+fI=
+			q5cFPCLmRS4LhbzTg5ilysmH4JZ+4ppIE9Rqf8SCx8k=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

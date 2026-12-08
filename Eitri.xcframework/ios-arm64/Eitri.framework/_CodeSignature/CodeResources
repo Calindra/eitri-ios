@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		uf3mXcLNkxmvOqLJIa05d1elbw8=
+		Zp9h/WcMgu7Ia4YtukQFITvFx5E=
 		</data>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		6EPf/McWE3z9fSL5PiiEPeKAe1Q=
+		3bATPIFdGuu83c4hSVnL3+iG8V8=
 		</data>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		0CGb3BpCueueP+SCsmLd/GaEnCc=
+		h2cj6KmtKKSc7zWgwOJ/W+OQt+0=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -61,7 +61,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6yCqltXgr1Ojv3iUKP4QJWtRudc5T4Buk2ki4dfFLOU=
+			px8G+y8iNuyqDgtKsgQp3g9jpdZUXsOpBCJ7TU9RNus=
 			</data>
 		</dict>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -89,7 +89,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ykobUDN8ZV1Mm33zRAlhjB2LwoxhotBNBK8e3tHkT8U=
+			jYGnkQxD+OG0njS8ei0oZrLOwi723U3495ABEjyXIII=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

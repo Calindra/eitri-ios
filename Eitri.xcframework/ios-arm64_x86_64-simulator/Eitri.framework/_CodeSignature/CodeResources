@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		QwI3o0lhO2HUghSVPH53IbE6zdM=
+		JZZlhcL72e2s9mZsRU/rX8hnQrE=
 		</data>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		6EPf/McWE3z9fSL5PiiEPeKAe1Q=
+		3bATPIFdGuu83c4hSVnL3+iG8V8=
 		</data>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		HlOZalV1TBTrCX9zsmfKrRFc6uA=
+		eB2/IRaFLlPq2sfW2rzoSsuto2E=
 		</data>
 		<key>Modules/Eitri.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		6EPf/McWE3z9fSL5PiiEPeKAe1Q=
+		3bATPIFdGuu83c4hSVnL3+iG8V8=
 		</data>
 		<key>Modules/Eitri.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/Eitri.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		C80dnkm7mP39i1R/pX3+KXLB0WQ=
+		D64g51kvbZbben/w/hxW/tpda9E=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -81,7 +81,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6yCqltXgr1Ojv3iUKP4QJWtRudc5T4Buk2ki4dfFLOU=
+			px8G+y8iNuyqDgtKsgQp3g9jpdZUXsOpBCJ7TU9RNus=
 			</data>
 		</dict>
 		<key>Modules/Eitri.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -109,14 +109,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			uqZYA9XQBrsTEQhgQiKH9S+KUXezEEygwtEzdy8JGWU=
+			J4/ehPAOigbuYsun0455jf1OBx3sZB1GwfH28iyhQyw=
 			</data>
 		</dict>
 		<key>Modules/Eitri.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6yCqltXgr1Ojv3iUKP4QJWtRudc5T4Buk2ki4dfFLOU=
+			px8G+y8iNuyqDgtKsgQp3g9jpdZUXsOpBCJ7TU9RNus=
 			</data>
 		</dict>
 		<key>Modules/Eitri.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -144,7 +144,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			q5cFPCLmRS4LhbzTg5ilysmH4JZ+4ppIE9Rqf8SCx8k=
+			3yXdj9Vp4lrL/z53YAIziMlY4ohkFkTHQ/sYl9OYn38=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
